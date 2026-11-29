@@ -1,6 +1,6 @@
 # cafe-portfolio
 
-Figma で作成した架空のコーヒーショップのデザインをもとに、  
+Photoshopで作成した架空のコーヒーショップのデザインをもとに、  
 HTML・CSS（SCSS）・JavaScript で実装した学習用のランディングページです。
 
 ## デモ
@@ -12,7 +12,6 @@ https://web-works07.github.io/cafe-portfolio/
 - HTML
 - CSS（SCSS）
 - JavaScript
-- Figma
 - Photoshop
 - GitHub / GitHub Pages
 
