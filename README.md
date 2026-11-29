@@ -1,7 +1,7 @@
 # cafe-portfolio
 
 Photoshopで作成した架空のコーヒーショップのデザインをもとに、  
-HTML・CSS（SCSS）・JavaScript で実装した学習用のランディングページです。
+HTML・CSS・JavaScript で実装した学習用のランディングページです。
 
 ## デモ
 https://web-works07.github.io/cafe-portfolio/
