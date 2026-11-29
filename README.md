@@ -4,13 +4,15 @@ Photoshopで作成した架空のコーヒーショップのデザインをも�
 HTML・CSS（SCSS）・JavaScript で実装した学習用のランディングページです。
 
 ## デモ
-
 https://web-works07.github.io/cafe-portfolio/
+
+## ソースコード
+https://github.com/web-works07/cafe-portfolio.git
 
 ## 使用技術
 
 - HTML
-- CSS（SCSS）
+- CSS
 - JavaScript
 - Photoshop
 - GitHub / GitHub Pages
@@ -19,7 +21,6 @@ https://web-works07.github.io/cafe-portfolio/
 
 - PC・スマートフォン両方に対応したレスポンシブデザイン
 - ハンバーガーメニューの開閉
-- スクロールに合わせた表示
 - 画像や余白を活かしたレイアウト
 
 ## 工夫した点
